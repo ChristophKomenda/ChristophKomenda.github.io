@@ -4,6 +4,8 @@ A lightweight, accessible, local-first project directory hosted with GitHub Page
 
 The portal presents 12 independently maintained projects, their installation guides, releases and community spaces. HACS catalog inclusions are recorded from the Home Assistant Community Apps distribution snapshot of 2026-12-29. Individual projects retain their own release and validation boundaries.
 
+[![Build & deploy](https://github.com/ChristophKomenda/ChristophKomenda.github.io/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/ChristophKomenda/ChristophKomenda.github.io/actions/workflows/pages.yml)
+
 ## Local development
 
 Requires Python 3 (standard library only). No npm dependencies or third-party tracking.
