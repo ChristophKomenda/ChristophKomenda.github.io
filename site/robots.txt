@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://christophkomenda.github.io/sitemap.xml
