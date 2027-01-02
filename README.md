@@ -20,7 +20,7 @@ Open http://localhost:8000. Edit `config/projects.json` to update the project di
 
 ## Deployment
 
-The Pages workflow builds and deploys on pushes to `main`, daily, or manually. Public GitHub star counts and latest stable tags are refreshed at build time when available. API failures degrade gracefully to the documented catalog/release snapshot without inventing counts. The website itself does not send GitHub API requests from visitors' browsers.
+The Pages workflow builds and deploys on pushes to `main`, daily, or manually from `main`. Pull requests targeting `main` build offline, validate the generated site, and upload a Pages artifact without deploying or using production metadata credentials. The deploy job alone has Pages write and OIDC permissions. Public GitHub star counts and latest stable tags are refreshed at build time when available. API failures degrade gracefully to the documented catalog/release snapshot without inventing counts. The website itself does not send GitHub API requests from visitors' browsers.
 
 ## Community
 
