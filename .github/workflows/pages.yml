@@ -25,7 +25,7 @@ jobs:
         run: python3 scripts/build.py --online
       - name: Validate output
         run: python3 scripts/check.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
